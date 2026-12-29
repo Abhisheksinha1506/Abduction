@@ -6,6 +6,9 @@ Fly over a midnight landscape, abduct Earth specimens, interrupt armed defenders
 
 ![Abduction: Midnight Harvest gameplay](audit/screenshots/desktop.png)
 
+
+![Abduction Architecture](docs/architecture.svg)
+
 ## What is included
 
 - Five-mission campaign with three difficulty settings.
